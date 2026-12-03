@@ -106,7 +106,8 @@ Loc/
 > This Program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.  
 > 본 프로그램은 AutoIt으로 제작되었습니다. 일부 백신이 바이러스로 오진 할 수 있습니다. 
 
-**File Checksum (SHA-256) :** `bba6c594cf7e548390636543d8b8829a2f05eb1f8d775384580087bc808974bb`
+**File Checksum (SHA-256) :** `bba6c594cf7e548390636543d8b8829a2f05eb1f8d775384580087bc808974bb`  
+**Archive Password (False-positive prevention) :** `miiime.com`  
 
 ---
 
