@@ -1,6 +1,6 @@
 # MIIIME File Generator (MFG™)
 
-MIIIMEFileGenerator · 미메파일제네레이터<br>
+MIIIMEGenerator · 미메제네레이터 · ミメジェネレータ<br>
 
 ![OS](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&style=flat-square)
 [![Language](https://img.shields.io/badge/Language-AutoIt-orange?logo=autoit&style=flat-square)](https://www.autoitscript.com/site/)
