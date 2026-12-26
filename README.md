@@ -17,7 +17,7 @@ A tool that helps you commit empty folders to GitHub.
 GitHub에 빈 폴더를 커밋할 수 있도록 돕는 도구입니다.
 
 <br>
-<img width="501" height="214" alt="001" src="https://github.com/miiimeworks/MFG/blob/main/Preview/20260417_214629.png?raw=true" style="margin-top: 20px; margin-bottom: 20px;">
+<img width="501" height="206" alt="001" src="https://github.com/miiimeworks/MFG/blob/main/Preview/001.png?raw=true" style="margin-top: 20px; margin-bottom: 20px;">
 <br>
 
 ---
